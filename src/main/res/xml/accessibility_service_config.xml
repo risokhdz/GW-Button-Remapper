@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<accessibility-service
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:accessibilityEventTypes="typeViewClicked"
+    android:accessibilityFeedbackType="feedbackGeneric"
+    android:notificationTimeout="0"
+    android:canRequestFilterKeyEvents="true"
+    android:description="@string/accessibility_service_description" />
+<!--
+  NOTE: accessibilityEventTypes is set to typeViewClicked here to satisfy AAPT,
+  but it is programmatically set to 0 in MyAccessibilityService.onServiceConnected()
+  for maximum battery optimization.
+-->

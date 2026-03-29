@@ -1,0 +1,41 @@
+# Built artifacts
+build/
+*.apk
+*.aar
+*.ap_
+*.dex
+
+# Gradle files
+.gradle/
+/local.properties
+/.gradle
+/captures/
+.externalNativeBuild
+.cxx
+/caches/
+/daemon/
+/native/
+/wrapper/
+
+# Android Studio / IDE files
+.idea/
+*.iml
+*.iws
+.project
+.settings
+.classpath
+bin/
+gen/
+out/
+
+# Log files
+*.log
+
+# macOS files
+.DS_Store
+
+# User-specific configuration
+captures/
+
+# Keep the Gradle wrapper
+!gradle-wrapper.jar

@@ -1,0 +1,7 @@
+<resources>
+    <color name="colorPrimary">#BB86FC</color>
+    <color name="colorBackground">#000000</color>
+    <color name="colorSurface">#1E1E1E</color>
+    <color name="colorText">#FFFFFF</color>
+    <color name="colorSubtext">#AAAAAA</color>
+</resources>

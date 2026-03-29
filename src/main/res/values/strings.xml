@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">GW8 Back Button</string>
+    <string name="accessibility_service_label">GW8 Back Button Remapper</string>
+    <string name="accessibility_service_description">
+        Remaps the back button on Galaxy Watch 8 (SM-L320):
+        1 tap = Back, 2 taps = Google Wallet, Long press = Power menu.
+        Zero battery cost when idle.
+    </string>
+</resources>

@@ -1,0 +1,10 @@
+<resources>
+    <!-- Base theme for Wear OS — lightweight, no ActionBar -->
+    <style name="AppTheme" parent="android:Theme.DeviceDefault">
+        <item name="android:windowBackground">@android:color/black</item>
+        <item name="android:colorPrimary">#BB86FC</item>
+        <item name="android:colorAccent">#BB86FC</item>
+        <item name="android:textColorPrimary">#FFFFFF</item>
+        <item name="android:textColorSecondary">#AAAAAA</item>
+    </style>
+</resources>
